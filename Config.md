@@ -1,5 +1,3 @@
-As of now config.txt only has three options.
-
 # How To Enter
 To enter options into the config file simple put the option name, a space, then the desired setting.
 
