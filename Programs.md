@@ -30,7 +30,7 @@ Name is denoted by 'n'. This is the name the process that you want to resize, le
 # <u>Path</u>
 Path is denoted by 'p'. This is the path to the program, only used if you're using Bowind to launch a program.
 ### Example
-    p=C:\Program Files (x86)\Steam\steamapps\common\Starbound\win64\starbound_opengl.exe
+    p=C:\Path\To\starbound_opengl.exe
 # <u>Shift</u>
 Shift is denoted by 's'. This shifts and resizes the window. It is read "move left,move up,increase width,increase height". This is only useful for a handful of games.
 ### Example
