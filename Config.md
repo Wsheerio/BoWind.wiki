@@ -1,10 +1,10 @@
-You can leave out all settings, Bowind will use default ones.
+You can leave out all settings, BoWind will use default ones.
 # <u>How To Enter</u>
 To enter options into the config file put the option name, a space, then the desired setting.
 ### Example
     debug false
 # <u>Debug</u>
-Setting this to true will make the console visible while Bowind is running.
+Setting this to true will make the console visible while BoWind is running.
 ### Possible Settings
 true
 
