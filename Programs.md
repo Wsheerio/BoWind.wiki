@@ -26,7 +26,7 @@ Name is denoted by 'n'. This is the name the process that you want to resize, le
 ![](https://a.pomf.cat/pgimcj.png)
 
 ### Example
-    n=Fallout4
+    n=DARKSOULS
 # <u>Path</u>
 Path is denoted by 'p'. This is the path to the program, only used if you're using Bowind to launch a program.
 ### Example
