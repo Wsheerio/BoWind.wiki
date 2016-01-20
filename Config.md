@@ -1,4 +1,4 @@
-# How To Enter
+# <u>How To Enter</u>
 To enter options into the config file simple put the option name, a space, then the desired setting.
 
     debug false
