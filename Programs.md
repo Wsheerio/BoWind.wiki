@@ -1,3 +1,4 @@
+You can leave out all settings except for the process name, obviously, and Bowind will fill them with default ones.
 # <u>How To Enter</u>
 Each line is for a single program. To enter options into the programs file put the option name, an equals sign, then the desired setting. To separate settings use a semicolon.
 ### Example
