@@ -14,6 +14,7 @@ Again, I'll be resizing Fallout 4 in this example.
 In this case I want to delay Bowind from resizing Fallout 4 because the game takes a few seconds to launch, I use the delay setting to delay the rezising by 2500ms.
 
 After setting the program configuration I need to create a shortcut to Bowind that tells it that I want to launch Fallout 4. To do this I simply right click Bowind.exe, press create shortcut, and add the process name, "Fallout4", into the target text box in the properties window of the shortcut. Don't forget the space and quotations.
+
 ![](https://a.pomf.cat/tifive.png)
 ![](https://a.pomf.cat/smzvbb.png)
 ![](https://a.pomf.cat/ykqwan.png)
@@ -34,6 +35,8 @@ After setting the program configuration I create a shortcut in the same way that
 Here comes the usefulness of setting overrides. I already have a configuration for JagexLauncher so if I want to launch Runescape from Bowind I need to override the argument.
 
 Using the same program configuration and creating a shortcut in the same way that I did previously I add the argument "g=runescape;d=4000" into the target text box of the properties window of the shortcut. This tells it to replace the argument set in the program configuration with "runescape" and to replace the delay in the program configuration with "4000". Don't forget the space and quotations.
+
 ![](https://a.pomf.cat/ewnbjo.png)
+
 
 After this I open the newly created shortcut and instead of launching Oldschool Runescape it launches Runescape.
