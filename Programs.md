@@ -27,6 +27,6 @@ Path is denoted by 'p'. This is the path to the program, only used if you're usi
 ### Example
     p=C:\Program Files (x86)\Steam\steamapps\common\Starbound\win64\starbound_opengl.exe
 # <u>Shift</u>
-Shift is denoted by 's'. This shifts and resizes the window. It is read "move left,move up, increase width, increase height". This is rarely needed.
+Shift is denoted by 's'. This shifts and resizes the window. It is read "move left,move up,increase width,increase height". This is only useful for a handful of games.
 ### Example
     s=0,96,0,96
