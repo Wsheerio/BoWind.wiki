@@ -1,3 +1,4 @@
+You can leave out all settings, Bowind will use default ones.
 # <u>How To Enter</u>
 To enter options into the config file put the option name, a space, then the desired setting.
 ### Example
