@@ -1,1 +1,1 @@
-When you first run Bowind it'll create a config.txt and programs.txt, you can do this yourself if you want to. Make sure you have at least [.NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643)
+When you first run BoWind it'll create a config.txt and programs.txt, you can do this yourself if you want to. Make sure you have at least [.NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643)
