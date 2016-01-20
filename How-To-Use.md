@@ -1,5 +1,5 @@
 # <u>Basic Use</u>
-For most games you can get away with configuration containing just the process name.
+For most games you can get away with the configuration containing just the process name.
 ### Example
 In this example I'll be resizing Fallout 4.
 
