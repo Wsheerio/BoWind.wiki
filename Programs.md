@@ -2,7 +2,7 @@ You can leave out all settings except for the process name, obviously, Bowind wi
 # <u>How To Enter</u>
 Each line is for a single program. To enter options into the programs file put the option name, an equals sign, then the desired setting. To separate settings use a semicolon.
 ### Example
-    d=15000;g=oldschool;n=JagexLauncher;p=C:\Users\Administrator\jagexcache\jagexlauncher\bin\JagexLauncher.exe;s=0,96,0,96
+    d=15000;g=oldschool;n=JagexLauncher;p=C:\Path\To\JagexLauncher.exe;s=0,96,0,96
 # <u>Aspect Ratio</u>
 Aspect ratio is denoted by 'a'. Width and height are separated by a comma. This defaults to your main monitors aspect ratio.
 ### Example
@@ -20,7 +20,11 @@ Arguments is denoted by 'g'. This lets you send arguments to the program. Only u
 ### Example
     g=oldschool
 # <u>Name</u>
-Name is denoted by 'n'. This is the name the process that you want to resize, leave off the .exe.
+Name is denoted by 'n'. This is the name the process that you want to resize, leave off the .exe. You can find this by opening the program and looking in task manager.
+
+![](https://a.pomf.cat/bbcnxz.png)
+![](https://a.pomf.cat/pgimcj.png)
+
 ### Example
     n=Fallout4
 # <u>Path</u>
