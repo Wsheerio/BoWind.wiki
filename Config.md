@@ -1,6 +1,6 @@
 # <u>How To Enter</u>
 To enter options into the config file put the option name, a space, then the desired setting.
-
+### Example
     debug false
 # <u>Debug</u>
 Setting this to true will make the console visible while Bowind is running.
