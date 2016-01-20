@@ -4,7 +4,7 @@ For most games you can get away with the configuration containing just the proce
 In this example I'll be resizing Fallout 4.
 
     n=Fallout4
-After setting the program configuration I simply open Fallout 4 then open BoWind.
+After setting the program configuration I simply open Fallout 4 then open BoWind. With debug set to true BoWind will stay open after resizing and each time enter is pressed it will resize again. With debug set to false BoWind will close after resizing.
 # <u>Shortcuts</u>
 BoWind can launch programs, this is useful as you can make a shortcut and it will launch the program and resize it all in one action.
 ### Example
@@ -19,7 +19,7 @@ After setting the program configuration I need to create a shortcut to BoWind th
 ![](https://a.pomf.cat/smzvbb.png)
 ![](https://a.pomf.cat/ykqwan.png)
 
-Now simply opening the shortcut will launch Fallout 4 and resize it.
+Now simply opening the shortcut will launch Fallout 4 and resize it. BoWind will always close regardless of your debug setting if it is used to launch a program.
 
 # <u>Shortcut Override</u>
 Shortcuts support overriding program settings. These are entered in the same way that settings are entered into programs.txt. These settings are entered in the target text box in the properties window of the shortcut after the process name.
