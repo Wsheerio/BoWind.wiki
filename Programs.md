@@ -1,4 +1,4 @@
-You can leave out all settings except for the process name, obviously, Bowind will use default ones.
+You can leave out all settings except for the process name, obviously, BoWind will use default ones.
 # <u>How To Enter</u>
 Each line is for a single program. To enter options into the programs file put the option name, an equals sign, then the desired setting. To separate settings use a semicolon.
 ### Example
@@ -8,7 +8,7 @@ Aspect ratio is denoted by 'a'. Width and height are separated by a comma. This 
 ### Example
     a=1366,768
 # <u>Compatibility Mode</u>
-Compatibility Mode is denoted by 'c'. This enables compatibility mode, if Bowind doesn't move windows try enabling this after double checking that you didn't typo the program name.
+Compatibility Mode is denoted by 'c'. This enables compatibility mode, if BoWind doesn't move windows try enabling this after double checking that you didn't typo the program name.
 ### Example
     c=true
 # <u>Delay</u>
@@ -16,7 +16,7 @@ Delay is denoted by 'd'. This delays the resizing of windows, it is in milliseco
 ### Example
     d=1500
 # <u>Arguments</u>
-Arguments is denoted by 'g'. This lets you send arguments to the program. Only used if you're using Bowind to launch a program.
+Arguments is denoted by 'g'. This lets you send arguments to the program. Only used if you're using BoWind to launch a program.
 ### Example
     g=oldschool
 # <u>Name</u>
@@ -28,7 +28,7 @@ Name is denoted by 'n'. This is the name the process that you want to resize, le
 ### Example
     n=DARKSOULS
 # <u>Path</u>
-Path is denoted by 'p'. This is the path to the program, only used if you're using Bowind to launch a program.
+Path is denoted by 'p'. This is the path to the program, only used if you're using BoWind to launch a program.
 ### Example
     p=C:\Path\To\starbound_opengl.exe
 # <u>Shift</u>
