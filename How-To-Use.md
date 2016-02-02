@@ -4,7 +4,7 @@ For most games you can get away with the configuration containing just the proce
 In this example I'll be resizing Fallout 4.
 
     n=Fallout4
-After setting the program configuration I simply open Fallout 4 then open BoWind. With debug set to true BoWind will stay open after resizing and each time enter is pressed it will resize again. With debug set to false BoWind will close after resizing.
+After setting the program configuration I simply open Fallout 4 then open BoWind. With debug set to true BoWind will stay open after resizing and display information on what it has done, each time enter is pressed it will resize again. With debug set to false BoWind will close after resizing.
 # <u>Shortcuts</u>
 BoWind can launch programs, this is useful as you can make a shortcut and it will launch the program and resize it all in one action.
 ### Example
