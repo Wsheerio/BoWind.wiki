@@ -4,7 +4,7 @@ Each line is for a single program. To enter options into the programs file put t
 ### Example
     d=15000;g=oldschool;n=JagexLauncher;p=C:\Path\To\JagexLauncher.exe;s=0,96,0,96
 # <u>Aspect Ratio</u>
-Aspect ratio is denoted by 'a'. Width and height are separated by a comma. This defaults to your main monitors aspect ratio.
+Aspect ratio is denoted by 'a'. Width and height are separated by a comma. This defaults to your main monitor's aspect ratio.
 ### Example
     a=1366,768
 # <u>Compatibility Mode</u>
